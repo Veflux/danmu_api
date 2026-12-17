@@ -5,3 +5,5 @@ keep_vars = true
 compatibility_flags = ["nodejs_compat"]
 
 [previews]
+
+# deploy
